@@ -1,0 +1,17 @@
+public class Main
+{
+    public static void main(String[] args) {
+
+       double purchasePrice  = 100.0;
+
+       final double SALES_TAX_RATE = 0.05;
+
+       double salesTax = purchasePrice * SALES_TAX_RATE;
+       double totalPrice = purchasePrice + salesTax;
+
+        System.out.println("Purchase Price: $" + purchasePrice);
+        System.out.println("Sales Tax: $" + salesTax);
+        System.out.println("Total Price: $" + totalPrice);
+    }
+
+}
